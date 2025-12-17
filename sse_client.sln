@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11222.16 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sse_client", "sse_client.csproj", "{FF886128-7292-7F16-4B65-142A3B976573}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FF886128-7292-7F16-4B65-142A3B976573}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FF886128-7292-7F16-4B65-142A3B976573}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FF886128-7292-7F16-4B65-142A3B976573}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FF886128-7292-7F16-4B65-142A3B976573}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4ED7F07C-B15E-47DB-85C5-C42457663CCE}
+	EndGlobalSection
+EndGlobal
